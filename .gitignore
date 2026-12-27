@@ -1,0 +1,77 @@
+# ---- Visual Studio / MSBuild ----
+.vs/
+*.user
+*.suo
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+
+# Build output
+[Oo]ut/
+[Oo]bj/
+[Bb]in/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+Win32/
+ipch/
+
+# Build intermediates
+*.obj
+*.ilk
+*.pdb
+*.ipdb
+*.iobj
+*.pch
+*.exp
+*.lib
+*.exe
+*.dll
+*.tlog
+*.recipe
+*.lastbuildstate
+*.CppClean.log
+*.rc.res
+*.res
+FileListAbsolute.txt
+UnsuccessfulBuild
+UpgradeLog*.*
+
+# Lib output of this project
+/lib/
+
+# ---- Editors / tooling ----
+.idea/
+.vscode/
+*.swp
+*~
+*.bak
+*.orig
+*.old
+*.tmp
+
+# ---- OS ----
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+.Spotlight-V100
+.Trashes
+
+# ---- Project runtime leftovers ----
+logs/
+dumps/
+*.log
+
+# ---- Python (for any helper scripts) ----
+__pycache__/
+*.pyc
+
+# ---- Allow the project's own libs / data ----
+!DMALibrary/libs/*.lib
+!DMALibrary/libs/*.h
+!DMALibrary/libs/*.db
+!DMALibrary/*.db
